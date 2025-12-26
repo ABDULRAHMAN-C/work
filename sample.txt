@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 "content from A"
 "content from B"
 "content from C"
@@ -6,3 +7,6 @@
 =======
 "content from B"
 >>>>>>> B
+=======
+"content from C"
+>>>>>>> C
