@@ -1,1 +1,4 @@
 "content from A"
+"content from B"
+"content from C"
+
